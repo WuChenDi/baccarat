@@ -15,32 +15,14 @@ The Mini App at `/webapp` only authenticates when opened from inside Telegram, a
 
 ![Operations console, landing site and the Mini App betting view with road maps](https://cdn.jsdelivr.net/gh/cdLab996/picture-lib/wudi/baccarat/og-image.png)
 
+---
+
+## What it does
+
 > **About this repository.** This is the public write-up. The implementation lives in a
 > private repository; what follows is the system design, the constraints that shaped it,
 > and the properties it is built to hold — enough to evaluate or rebuild the architecture,
 > not a code drop.
-
----
-
-## Contents
-
-- [What it does](#what-it-does)
-- [Architecture](#architecture)
-- [Why this shape: two Telegram constraints](#why-this-shape-two-telegram-constraints)
-- [Four trust boundaries in one Worker](#four-trust-boundaries-in-one-worker)
-- [Game and money model](#game-and-money-model)
-- [Fairness: release a card, never supply one](#fairness-release-a-card-never-supply-one)
-- [What the live feed does and does not reveal](#what-the-live-feed-does-and-does-not-reveal)
-- [Bot commands](#bot-commands)
-- [Operations console](#operations-console)
-- [Data model and configuration](#data-model-and-configuration)
-- [Operating it](#operating-it)
-- [Known limits and deliberate omissions](#known-limits-and-deliberate-omissions)
-- [Tech stack](#tech-stack)
-
----
-
-## What it does
 
 | Surface | Who uses it | What it is |
 |---|---|---|
